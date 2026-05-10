@@ -1,0 +1,600 @@
+/* ==========================
+ *  SKY SHUTING 2.0 STYLE
+ = *========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#05070d;
+    color:white;
+    font-family:'Orbitron',sans-serif;
+    overflow-x:hidden;
+    position:relative;
+}
+
+/* ==========================
+ *  BACKGROUND
+ = *========================= */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at top,
+                    rgba(0,255,255,.12),
+                    transparent 40%),
+
+                    radial-gradient(circle at bottom,
+                                    rgba(255,0,100,.12),
+                                    transparent 40%);
+
+                    z-index:-5;
+}
+
+/* ==========================
+ *  PARTICLES
+ = *========================= */
+
+#particles{
+position:fixed;
+inset:0;
+width:100%;
+height:100%;
+z-index:-3;
+}
+
+/* ==========================
+ *  SCREEN NOISE
+ = *========================= */
+
+.screen-noise{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:9999;
+    opacity:.03;
+
+    background-image:
+    repeating-radial-gradient(
+        circle at center,
+        white 0px,
+        transparent 2px
+    );
+}
+
+/* ==========================
+ *  NAVBAR
+ = *========================= */
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:999;
+    backdrop-filter:blur(20px);
+
+    background:
+    rgba(10,10,15,.4);
+
+    border-bottom:
+    1px solid rgba(0,255,255,.1);
+}
+
+.nav-container{
+    max-width:1400px;
+    margin:auto;
+    padding:20px 30px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:900;
+
+    color:cyan;
+
+    text-shadow:
+    0 0 20px cyan;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:cyan;
+
+    text-shadow:
+    0 0 20px cyan;
+}
+
+/* ==========================
+ *  LANGUAGE
+ = *========================= */
+
+.language-box{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+#language-select{
+background:
+rgba(255,255,255,.06);
+
+border:
+1px solid cyan;
+
+color:white;
+
+padding:8px 14px;
+
+border-radius:12px;
+
+cursor:pointer;
+}
+
+/* ==========================
+ *  HERO
+ = *========================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+}
+
+.hero-overlay{
+    position:absolute;
+    inset:0;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.3),
+                    rgba(0,0,0,.8));
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero-badge{
+    display:inline-block;
+
+    padding:10px 20px;
+
+    border:
+    1px solid cyan;
+
+    border-radius:999px;
+
+    margin-bottom:25px;
+
+    color:cyan;
+}
+
+.hero-title{
+    font-size:100px;
+    font-weight:900;
+
+    text-transform:uppercase;
+
+    background:
+    linear-gradient(
+        90deg,
+        cyan,
+        white,
+        #00aaff);
+
+        -webkit-background-clip:text;
+        -webkit-text-fill-color:transparent;
+
+        text-shadow:
+        0 0 50px cyan;
+}
+
+.hero-text{
+    margin-top:20px;
+    font-size:22px;
+    color:#aaa;
+}
+
+/* ==========================
+ *  BUTTONS
+ = *========================= */
+
+.main-btn{
+    margin-top:40px;
+
+    border:none;
+    outline:none;
+
+    padding:20px 60px;
+
+    border-radius:18px;
+
+    font-size:22px;
+    cursor:pointer;
+
+    color:white;
+
+    background:
+    linear-gradient(
+        135deg,
+        #00eaff,
+        #005dff);
+
+        transition:.4s;
+
+        box-shadow:
+        0 0 35px rgba(0,255,255,.3);
+}
+
+.main-btn:hover{
+    transform:
+    scale(1.08);
+
+    box-shadow:
+    0 0 60px cyan;
+}
+
+/* ==========================
+ *  FLOATING CARDS
+ = *========================= */
+
+.cards-section{
+    padding:120px 10%;
+}
+
+.cards-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.floating-card{
+    width:320px;
+
+    background:
+    rgba(255,255,255,.05);
+
+    border:
+    1px solid rgba(0,255,255,.1);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    backdrop-filter:blur(25px);
+
+    transition:.4s;
+
+    animation:
+    floating 5s infinite ease-in-out;
+}
+
+.floating-card h2{
+    margin-bottom:15px;
+}
+
+.floating-card p{
+    color:#bbb;
+}
+
+.floating-card:hover{
+    transform:
+    translateY(-12px)
+    scale(1.04);
+
+    box-shadow:
+    0 0 40px rgba(0,255,255,.25);
+}
+
+@keyframes floating{
+    0%{
+        transform:
+        translateY(0px);
+    }
+
+    50%{
+        transform:
+        translateY(-15px);
+    }
+
+    100%{
+        transform:
+        translateY(0px);
+    }
+}
+
+/* ==========================
+ *  DESCRIPTION
+ = *========================= */
+
+.description{
+    padding:150px 10%;
+    text-align:center;
+}
+
+.section-title{
+    font-size:60px;
+    margin-bottom:30px;
+}
+
+.desc-text{
+    max-width:900px;
+    margin:auto;
+
+    line-height:1.8;
+    color:#bbb;
+}
+
+.links-box{
+    margin-top:50px;
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.cool-link{
+    text-decoration:none;
+    color:cyan;
+
+    border:
+    1px solid cyan;
+
+    padding:15px 30px;
+
+    border-radius:15px;
+
+    transition:.4s;
+}
+
+.cool-link:hover{
+    transform:
+    translateY(-6px);
+
+    box-shadow:
+    0 0 35px cyan;
+}
+
+/* ==========================
+ *  COMING SOON
+ = *========================= */
+
+.coming-soon{
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.coming-content{
+    text-align:center;
+    position:relative;
+}
+
+.coming-title{
+    font-size:100px;
+    text-transform:uppercase;
+
+    animation:
+    pulseGlow 2s infinite;
+}
+
+@keyframes pulseGlow{
+    0%{
+        text-shadow:
+        0 0 20px cyan;
+    }
+
+    50%{
+        text-shadow:
+        0 0 70px cyan;
+    }
+
+    100%{
+        text-shadow:
+        0 0 20px cyan;
+    }
+}
+
+.pulse-ring{
+    position:absolute;
+
+    width:250px;
+    height:250px;
+
+    border:
+    2px solid rgba(0,255,255,.2);
+
+    border-radius:50%;
+
+    left:50%;
+    top:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+    animation:
+    pulseRing 3s infinite;
+}
+
+@keyframes pulseRing{
+    0%{
+        transform:
+        translate(-50%,-50%)
+        scale(.8);
+
+        opacity:1;
+    }
+
+    100%{
+        transform:
+        translate(-50%,-50%)
+        scale(1.5);
+
+        opacity:0;
+    }
+}
+
+/* ==========================
+ *  REVEAL ANIMATION
+ = *========================= */
+
+.reveal{
+    opacity:0;
+
+    transform:
+    translateY(80px)
+    scale(.9);
+
+    transition:
+    1s ease;
+}
+
+.reveal.active{
+    opacity:1;
+
+    transform:
+    translateY(0)
+    scale(1);
+}
+
+/* ==========================
+ *  GLITCH
+ = *========================= */
+
+.glitch-active{
+    animation:
+    glitch .25s linear;
+}
+
+@keyframes glitch{
+    0%{
+        transform:translate(0);
+    }
+
+    20%{
+        transform:
+        translate(-4px,2px);
+    }
+
+    40%{
+        transform:
+        translate(4px,-2px);
+    }
+
+    60%{
+        transform:
+        translate(-2px,4px);
+    }
+
+    80%{
+        transform:
+        translate(2px,-4px);
+    }
+
+    100%{
+        transform:translate(0);
+    }
+}
+
+/* ==========================
+ *  AFK 67
+ = *========================= */
+
+#afk67{
+position:fixed;
+
+right:30px;
+bottom:30px;
+
+font-size:90px;
+font-weight:900;
+
+color:red;
+
+opacity:0;
+
+transition:.6s;
+
+z-index:99999;
+
+pointer-events:none;
+}
+
+#afk67.show{
+opacity:1;
+
+animation:
+flicker .2s infinite;
+}
+
+@keyframes flicker{
+    from{
+        opacity:.4;
+    }
+
+    to{
+        opacity:1;
+    }
+}
+
+/* ==========================
+ *  MOBILE
+ = *========================= */
+
+@media(max-width:768px){
+
+    .hero-title{
+        font-size:55px;
+    }
+
+    .coming-title{
+        font-size:55px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .floating-card{
+        width:100%;
+    }
+
+    .section-title{
+        font-size:40px;
+    }
+
+}

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Sky Shuting 2.0</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css">
+</head>
+
+<body>
+
+    <!-- PARTICLES -->
+    <canvas id="particles"></canvas>
+
+    <!-- SCREEN NOISE -->
+    <div class="screen-noise"></div>
+
+    <!-- AFK NUMBER -->
+    <div id="afk67" class="glitch">
+        67
+    </div>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="nav-container">
+
+            <div class="logo glitch">
+                SKY SHUTING
+            </div>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="#home"
+                        data-lang="home">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#description"
+                        data-lang="description">
+                        Description
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#coming"
+                        data-lang="comingSoon">
+                        Coming Soon
+                    </a>
+                </li>
+
+            </ul>
+
+            <!-- LANGUAGE -->
+            <div class="language-box">
+
+                <span
+                    data-lang="language">
+                    Language
+                </span>
+
+                <select
+                    id="language-select">
+
+                    <option value="en">
+                        🇬🇧 EN
+                    </option>
+
+                    <option value="ua">
+                        🇺🇦 UA
+                    </option>
+
+                    <option value="ru">
+                        🇷🇺 RU
+                    </option>
+
+                    <option value="pl">
+                        🇵🇱 PL
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section
+        id="home"
+        class="hero">
+
+        <div
+            class="hero-overlay">
+        </div>
+
+        <div
+            class="hero-content reveal">
+
+            <div class="hero-badge">
+                ROBLOX SHOOTER
+            </div>
+
+            <h1
+                class="hero-title glitch"
+                data-lang="heroTitle">
+
+                Sky Shuting
+
+            </h1>
+
+            <p class="hero-text">
+                Cinematic futuristic
+                shooter experience
+            </p>
+
+            <div class="hero-buttons">
+
+                <button
+                    id="play-btn"
+                    class="main-btn hover-glow"
+                    data-lang="playGame">
+
+                    Play Game
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FLOATING CARDS -->
+    <section
+        class="cards-section">
+
+        <div
+            class="cards-container">
+
+            <div
+                class="floating-card reveal hover-glow">
+
+                <h2>
+                    ⚔ Shooter Combat
+                </h2>
+
+                <p>
+                    Dynamic FPS action
+                    with cinematic battles.
+                </p>
+
+            </div>
+
+            <div
+                class="floating-card reveal hover-glow">
+
+                <h2>
+                    🌌 Futuristic World
+                </h2>
+
+                <p>
+                    Neon aesthetics and
+                    immersive visuals.
+                </p>
+
+            </div>
+
+            <div
+                class="floating-card reveal hover-glow">
+
+                <h2>
+                    🚀 Multiplayer
+                </h2>
+
+                <p>
+                    Fight with players
+                    in intense battles.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- DESCRIPTION -->
+    <section
+        id="description"
+        class="description reveal">
+
+        <div
+            class="description-container">
+
+            <h2
+                class="section-title"
+                data-lang="descTitle">
+
+                About The Game
+
+            </h2>
+
+            <p
+                class="desc-text"
+                data-lang="descText">
+
+                Sky Shuting 2.0 is an
+                action-packed Roblox
+                shooter with dynamic
+                gameplay and cinematic
+                combat.
+
+            </p>
+
+            <div class="links-box">
+
+                <a
+                    href="https://www.roblox.com/games/82581043357126/Sky-shuting-2-0"
+                    target="_blank"
+                    class="cool-link hover-glow"
+                    data-lang="gameLink">
+
+                    Play on Roblox
+
+                </a>
+
+                <a
+                    href="https://www.roblox.com/users/1705553491/profile/"
+                    target="_blank"
+                    class="cool-link hover-glow"
+                    data-lang="devLink">
+
+                    Developer Profile
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- COMING SOON -->
+    <section
+        id="coming"
+        class="coming-soon">
+
+        <div
+            class="coming-content reveal">
+
+            <h2
+                class="coming-title glitch"
+                data-lang="coming">
+
+                Coming Soon
+
+            </h2>
+
+            <div class="pulse-ring">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SCRIPT -->
+    <script src="script.js">
+    </script>
+
+</body>
+</html>
